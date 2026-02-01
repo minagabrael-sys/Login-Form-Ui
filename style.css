@@ -1,0 +1,123 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    border: none;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body{
+    background-image: linear-gradient( to right bottom,#1362a2,#dc5df8);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+}
+header{
+    display: flex;
+    font-size: x-large;
+    color: white;
+    margin-top: 50px;
+
+}
+.container{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    height: 55%;
+    margin-bottom: 150px;
+    font-size: larger;
+    padding: 30px;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+}
+input{
+    background-color: whitesmoke;
+    height: 30px;
+}
+label{
+    padding: 5px;
+}
+.username{
+    display: flex;
+    flex-direction: column;
+}
+.password{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.checkbox{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+
+}
+.checkbox input{
+    width: 20px;
+}
+.checkbox input:hover{
+    cursor: pointer;
+}
+nav{
+    margin-top: 20px;
+    display: inline-flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+.button{
+    margin-top: 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.button:hover{
+    cursor: pointer;
+}
+.button:active{
+    opacity: 0.6;
+}
+nav{
+    margin-top: 30px;
+}
+nav a{
+    color: white;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.facebook{
+    width: 50px;
+    padding-right: 20px;
+}
+.facebook:hover{
+    transform: scale(1.1);
+}
+.google{
+    width: 50px;
+    padding-left: 20px;
+}
+.google:hover{
+    transform: scale(1.1);}
+
+@media(max-width :600px){
+    .checkbox {font-size: medium;}
+    nav{
+        font-size: medium;
+    }
+}
+
+
+    
